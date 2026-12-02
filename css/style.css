@@ -157,7 +157,7 @@ img, iframe{
 
 } */
 
-@media screen and (max-width: 1080px) {
+@media screen and (max-width: 1200px) {
     
      body {
         font-size: 95%;
@@ -179,9 +179,12 @@ img, iframe{
     justify-content: center;
   } 
 
+  .navilink {
+    font-size: 140%;
+  }
 } 
 
-@media screen and (max-width: 768px) {
+@media screen and (max-width: 720px) {
 
 body {
     font-size: 90%;
