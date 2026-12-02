@@ -159,9 +159,9 @@ img, iframe{
 
 @media screen and (max-width: 1200px) {
     
-     /* body {
+     body {
         font-size: 95%;
-  } */
+  }
 
   .hello {
     flex-direction: column;
