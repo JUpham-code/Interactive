@@ -179,7 +179,18 @@ img, iframe{
     justify-content: center;
   } 
 
+  .navi {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .navilink {
+    padding: 2%;
+    margin: 1%;
 } 
+}
 
 @media screen and (max-width: 720px) {
 
