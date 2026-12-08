@@ -271,12 +271,6 @@ p {
 } 
 }
 
-.one, .two, .three {
-    padding: 2%;
-    background-color: rgb(0, 0, 0);
-    border-radius: 3.125em;
-}
-
 @media screen and (max-width: 600px) {
 
 body {
