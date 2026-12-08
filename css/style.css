@@ -228,6 +228,7 @@ p {
 
 
 
+
 /* @media screen and (max-width: 480px) {
 
   body {
@@ -238,7 +239,7 @@ p {
 
 @media screen and (max-width: 1200px) {
     
-     body {
+    body {
         font-size: 95%;
   }
 
@@ -269,6 +270,10 @@ p {
     padding: 2%;
     margin: 1%;
 } 
+.one, .two, .three {
+    padding: 3%;
+}
+
 }
 
 @media screen and (max-width: 600px) {
