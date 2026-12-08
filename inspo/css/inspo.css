@@ -32,10 +32,10 @@ go ahead and play with these, can you get the colors to change? What do you noti
     flex-wrap: nowrap;
  }
 
- @media screen and (max-width: 1080px) {
+ @media screen and (max-width: 1200px) {
 
    article {
-      width: 80%;
+      width: 90%;
       align-items: center;
    }
    
@@ -45,7 +45,15 @@ go ahead and play with these, can you get the colors to change? What do you noti
    }
 
    .pic {
-      width: 70%;
+      width: 90%;
+      padding: 1%;
+   }
+ }
+
+ @media screen and (max-width: 600px) {
+
+   .pic {
+      width: 100%;
       padding: 1%;
    }
  }
